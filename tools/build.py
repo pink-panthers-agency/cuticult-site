@@ -161,7 +161,7 @@ def page_html(p):
     ]
     ld_html = "".join('<script type="application/ld+json">\n%s\n</script>\n' % json.dumps(x, ensure_ascii=False) for x in ld)
     header = (HEADER.replace('href="#top"', 'href="/"')
-              .replace('href="#services"', 'href="/#services"').replace('href="#works"', 'href="/#works"')
+              .replace('href="#services"', 'href="/#services"').replace('href="#works"', 'href="/#works"').replace('href="#team"', 'href="/#team"')
               .replace('href="#prices"', 'href="/#prices"').replace('href="#contacts"', 'href="#contacts"'))
     return f'''<!doctype html>
 <html lang="uk">
